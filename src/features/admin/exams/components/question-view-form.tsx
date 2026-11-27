@@ -17,7 +17,7 @@ export default async function QuestionViewForm({ params }: Props) {
 
     if (question.examId !== id) notFound();
 
-    const examPath = `/admin/exams/${encodeURIComponent(id)}`;
+    const examPath = `/admin/exam/${encodeURIComponent(id)}`;
     const questionPath = `${examPath}/questions/${encodeURIComponent(question.id)}`;
     const jwt = await getAuthToken();
     const canManageQuestions = jwt?.user?.role === USER_role.superAdmin;

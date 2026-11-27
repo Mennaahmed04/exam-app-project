@@ -51,7 +51,7 @@ const DESCRIPTION_ID = 'delete-question-description';
 // Shared classes for the items in the actions menu
 const MENU_ITEM_CLASS = 'flex items-center gap-2 px-3 py-2';
 
-const examPath = (examId: string) => `/admin/exams/${encodeURIComponent(examId)}`;
+const examPath = (examId: string) => `/admin/exam/${encodeURIComponent(examId)}`;
 
 // Delete state and logic shared by the row menu and the delete button
 const useDeleteQuestion = ({

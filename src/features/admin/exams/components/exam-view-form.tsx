@@ -39,7 +39,7 @@ export default async function ExamViewForm({ params, searchParams }: Props) {
             <div className='flex flex-col gap-3 py-2 px-4 border-t border-gray-100 bg-white sm:flex-row sm:justify-between sm:items-center sm:px-6'>
                 <div className="flex flex-col">
                     <h1 className=" font-semibold text-[18px]">{exam.title}</h1>
-                    <p className="text-gray-400 text-sm flex flex-row gap-1 ">Diploma:<Link className="underline flex flex-row gap-1" href={`/admin/diplomas/${encodeURIComponent(exam.diplomaId)}`}> {exam.diplomaTitle} <ExternalLink size={17} /></Link></p>
+                    <p className="text-gray-400 text-sm flex flex-row gap-1 ">Diploma:<Link className="underline flex flex-row gap-1" href={`/admin/diploma/${encodeURIComponent(exam.diplomaId)}`}> {exam.diplomaTitle} <ExternalLink size={17} /></Link></p>
                 </div>
                 <div className="grid grid-cols-1 gap-2 sm:flex sm:flex-row sm:flex-wrap">
                     <ImmutableToggle
@@ -58,7 +58,7 @@ export default async function ExamViewForm({ params, searchParams }: Props) {
                         </Button>
                     ) : (
                         <Link
-                            href={`/admin/exams/${encodeURIComponent(exam.id)}/edit`}
+                            href={`/admin/exam/${encodeURIComponent(exam.id)}/edit`}
                             className={`${buttonVariants()} rounded-none bg-blue-600 p-4 gap-2.5 text-white hover:bg-blue-700`}
                         >
                             <PenLine /> Edit
@@ -82,7 +82,7 @@ export default async function ExamViewForm({ params, searchParams }: Props) {
                 </div>
                 <div>
                     <span className="text-sm text-gray-400">Diploma</span>
-                    <p className="text-gray-800"><Link className="flex flex-row gap-1 items-center" href={`/admin/diplomas/${encodeURIComponent(exam.diplomaId)}`}> {exam.diplomaTitle} <ExternalLink size={17} /></Link></p>
+                    <p className="text-gray-800"><Link className="flex flex-row gap-1 items-center" href={`/admin/diploma/${encodeURIComponent(exam.diplomaId)}`}> {exam.diplomaTitle} <ExternalLink size={17} /></Link></p>
                 </div>
                 <div>
                     <span className="text-sm text-gray-400">Duration</span>
@@ -107,7 +107,7 @@ export default async function ExamViewForm({ params, searchParams }: Props) {
                         </Button>
                     ) : (
                         <Link
-                            href={`/admin/exams/${encodeURIComponent(exam.id)}/questions/new`}
+                            href={`/admin/exam/${encodeURIComponent(exam.id)}/questions/new`}
                             className={`${buttonVariants()} w-full justify-center rounded-none text-white sm:w-auto`}
                         >
                             <Plus /> Add Question

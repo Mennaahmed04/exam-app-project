@@ -39,7 +39,7 @@ const apiUrl = (path: string) => `${process.env.NEXT_PUBLIC_API_URL}${path}`;
 const examUrl = (examId?: string) => apiUrl(`/exams${examId ? `/${encodeURIComponent(examId)}` : ''}`);
 
 // Page path in the admin area, for revalidatePath
-const examPagePath = (examId: string) => `/admin/exams/${encodeURIComponent(examId)}`;
+const examPagePath = (examId: string) => `/admin/exam/${encodeURIComponent(examId)}`;
 
 // Headers for requests that send JSON
 const jsonHeaders = (token: string) => ({
@@ -136,7 +136,7 @@ export const createExam = async (values: ExamValues): Promise<void> => {
   }
 
   // Refresh the list page
-  revalidatePath('/admin/exams');
+  revalidatePath('/admin/exam');
 };
 
 export const updateExam = async (examId: string, values: UpdateExamValues): Promise<void> => {
@@ -149,7 +149,7 @@ export const updateExam = async (examId: string, values: UpdateExamValues): Prom
   }
 
   // Refresh the list page, the details page and the edit page
-  revalidatePath('/admin/exams');
+  revalidatePath('/admin/exam');
   revalidatePath(examPagePath(examId));
   revalidatePath(`${examPagePath(examId)}/edit`);
 };
@@ -164,7 +164,7 @@ export const deleteExam = async (examId: string): Promise<void> => {
   }
 
   // Refresh the list page
-  revalidatePath('/admin/exams');
+  revalidatePath('/admin/exam');
 };
 
 export const createExamQuestion = async (
@@ -182,6 +182,6 @@ export const createExamQuestion = async (
   }
 
   // Refresh the list page and the exam page (the question count changed)
-  revalidatePath('/admin/exams');
+  revalidatePath('/admin/exam');
   revalidatePath(examPagePath(examId));
 };

@@ -37,7 +37,7 @@ export default async function DiplomaViewForm({ params }: Props) {
             </Button>
           ) : (
             <Link
-              href={`/admin/diplomas/${encodeURIComponent(diploma.id)}/edit`}
+              href={`/admin/diploma/${encodeURIComponent(diploma.id)}/edit`}
               className={`${buttonVariants()} w-full justify-center rounded-none bg-blue-600 p-4 gap-2.5 text-white hover:bg-blue-700 sm:w-auto`}
             >
               <PenLine /> Edit

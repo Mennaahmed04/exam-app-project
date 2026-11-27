@@ -60,7 +60,7 @@ const toQuestionDraft = (question: Question, id: number, examImmutable: boolean)
   };
 };
 
-const examPath = (examId: string) => `/admin/exams/${encodeURIComponent(examId)}`;
+const examPath = (examId: string) => `/admin/exam/${encodeURIComponent(examId)}`;
 
 // Example: "1 question", "3 questions"
 const formatQuestionCount = (count: number) => `${count} ${count === 1 ? 'question' : 'questions'}`;

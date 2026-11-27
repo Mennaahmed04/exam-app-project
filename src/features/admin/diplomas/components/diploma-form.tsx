@@ -19,7 +19,7 @@ type Props =
 
 type SelectedImage = { file: File; previewUrl: string };
 
-const LIST_PATH = '/admin/diplomas';
+const LIST_PATH = '/admin/diploma';
 
 // Allowed image formats and max size (5 MB)
 const IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/gif', 'image/webp'];
@@ -37,7 +37,7 @@ const uploadImage = async (file: File): Promise<string> => {
   const uploadData = new FormData();
   uploadData.set('image', file);
 
-  const response = await fetch('/api/admin/diplomas/upload', {
+  const response = await fetch('/api/admin/diploma/upload', {
     method: 'POST',
     body: uploadData,
   });

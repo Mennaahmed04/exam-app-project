@@ -16,7 +16,7 @@ export default async function NewExamPage() {
     <>
       <AdminBreadcrumb
         items={[
-          { label: "Exams", href: "/admin/exams" },
+          { label: "Exams", href: "/admin/exam" },
           { label: "Add New Exam" },
         ]}
       />

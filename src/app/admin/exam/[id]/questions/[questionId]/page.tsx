@@ -12,14 +12,14 @@ export default async function QuestionViewPage({ params }: Props) {
 
     if (question.examId !== id) notFound();
 
-    const examPath = `/admin/exams/${encodeURIComponent(id)}`;
+    const examPath = `/admin/exam/${encodeURIComponent(id)}`;
     const questionPath = `${examPath}/questions/${encodeURIComponent(question.id)}`;
 
     return (
         <>
             <AdminBreadcrumb
                 items={[
-                    { label: "Exams", href: "/admin/exams" },
+                    { label: "Exams", href: "/admin/exam" },
                     { label: question.exam.title, href: examPath },
                     { label: "Questions", href: `${examPath}/questions` },
                     { label: question.text, href: questionPath },

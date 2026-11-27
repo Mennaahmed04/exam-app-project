@@ -23,7 +23,7 @@ export default function ExamDeleteButton({
         try {
             await deleteExam(examId);
             toast.success("Exam deleted successfully");
-            router.push("/admin/exams");
+            router.push("/admin/exam");
             router.refresh();
         } catch (error) {
             toast.error(error instanceof Error ? error.message : "Could not delete exam");

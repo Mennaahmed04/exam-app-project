@@ -26,7 +26,7 @@ const apiUrl = (path: string) => `${process.env.NEXT_PUBLIC_API_URL}${path}`;
 const questionUrl = (id: string) => apiUrl(`/questions/${encodeURIComponent(id)}`);
 
 // Page paths in the admin area, for revalidatePath
-const examPagePath = (examId: string) => `/admin/exams/${encodeURIComponent(examId)}`;
+const examPagePath = (examId: string) => `/admin/exam/${encodeURIComponent(examId)}`;
 const questionPagePath = (examId: string, questionId: string) =>
   `${examPagePath(examId)}/questions/${encodeURIComponent(questionId)}`;
 

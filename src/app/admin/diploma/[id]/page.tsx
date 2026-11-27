@@ -12,7 +12,7 @@ export default async function DiplomaPage({ params }: Props) {
     <div>
       <AdminBreadcrumb
         items={[
-          { label: "Diplomas", href: "/admin/diplomas" },
+          { label: "Diplomas", href: "/admin/diploma" },
           { label: diploma.title },
         ]}
       />

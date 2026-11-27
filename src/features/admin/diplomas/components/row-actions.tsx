@@ -166,7 +166,7 @@ const RowActions = ({ id, immutable, onDeleted }: RowActionsProps) => {
           <ul className="absolute right-0 top-full z-20 mt-1 w-32 border bg-white text-xs shadow-lg">
             <li>
               <Link
-                href={`/admin/diplomas/${encodedId}`}
+                href={`/admin/diploma/${encodedId}`}
                 className={`${MENU_ITEM_CLASS} hover:bg-gray-50`}
               >
                 <Eye size={14} className="text-emerald-500" /> View
@@ -174,7 +174,7 @@ const RowActions = ({ id, immutable, onDeleted }: RowActionsProps) => {
             </li>
             <li>
               <Link
-                href={`/admin/diplomas/${encodedId}/edit`}
+                href={`/admin/diploma/${encodedId}/edit`}
                 aria-disabled={immutable}
                 onClick={handleEditClick}
                 className={`${MENU_ITEM_CLASS} hover:bg-gray-50 ${immutable ? 'cursor-not-allowed opacity-50' : ''}`}

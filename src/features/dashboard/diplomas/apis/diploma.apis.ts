@@ -116,8 +116,8 @@ export const updateDiploma = async (id: string, values: DiplomaValues): Promise<
   if (!body.status) throw new Error(body.message || 'Could not update diploma');
 
   // Refresh the list page and the edit page
-  revalidatePath('/admin/diplomas');
-  revalidatePath(`/admin/diplomas/${encodeURIComponent(id)}/edit`);
+  revalidatePath('/admin/diploma');
+  revalidatePath(`/admin/diploma/${encodeURIComponent(id)}/edit`);
 };
 
 export const createDiploma = async (values: DiplomaValues): Promise<void> => {
@@ -136,7 +136,7 @@ export const createDiploma = async (values: DiplomaValues): Promise<void> => {
   if (!body.status) throw new Error(body.message || 'Could not create diploma');
 
   // Refresh the list page
-  revalidatePath('/admin/diplomas');
+  revalidatePath('/admin/diploma');
 };
 
 export const deleteDiploma = async (id: string): Promise<void> => {

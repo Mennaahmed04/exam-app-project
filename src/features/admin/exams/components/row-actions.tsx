@@ -53,7 +53,7 @@ const RowActions = ({
           <ul className="absolute right-0 top-full z-20 mt-1 w-35 border bg-white text-xs shadow-lg">
             <li>
               <Link
-                href={`/admin/exams/${encodeURIComponent(id)}`}
+                href={`/admin/exam/${encodeURIComponent(id)}`}
                 onClick={() => setOpen(false)}
                 className="flex items-center gap-2 px-3 py-2 hover:bg-gray-50"
               >
@@ -62,7 +62,7 @@ const RowActions = ({
             </li>
             <li>
               <Link
-                href={`/admin/exams/${encodeURIComponent(id)}/edit`}
+                href={`/admin/exam/${encodeURIComponent(id)}/edit`}
                 onClick={() => setOpen(false)}
                 className="flex items-center gap-2 px-3 py-2 hover:bg-gray-50"
               >
@@ -71,7 +71,7 @@ const RowActions = ({
             </li>
             <li>
               <Link
-                href={`/admin/exams/${encodeURIComponent(id)}/questions/new`}
+                href={`/admin/exam/${encodeURIComponent(id)}/questions/new`}
                 onClick={() => setOpen(false)}
                 className="flex items-center gap-2 px-3 py-2 hover:bg-gray-50"
               >

@@ -15,7 +15,7 @@ export default async function ExamPage({ params, searchParams }: Props) {
     <>
       <AdminBreadcrumb
         items={[
-          { label: "Exams", href: "/admin/exams" },
+          { label: "Exams", href: "/admin/exam" },
           { label: exam.title },
         ]}
       />

@@ -22,8 +22,8 @@ export default async function EditExamQuestionPage({ params }: Props) {
         <>
             <AdminBreadcrumb
                 items={[
-                    { label: "Exams", href: "/admin/exams" },
-                    { label: question.exam.title, href: `/admin/exams/${encodeURIComponent(id)}` },
+                    { label: "Exams", href: "/admin/exam" },
+                    { label: question.exam.title, href: `/admin/exam/${encodeURIComponent(id)}` },
                     { label: "Edit Question" },
                 ]}
             />

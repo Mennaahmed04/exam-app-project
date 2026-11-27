@@ -63,7 +63,7 @@ export default function ExamQuestionsSection({
 
   // Immutable exams can only get new questions from super admins
   const canAddQuestions = !isImmutable || canManageQuestions;
-  const newQuestionPath = `/admin/exams/${encodeURIComponent(exam.id)}/questions/new`;
+  const newQuestionPath = `/admin/exam/${encodeURIComponent(exam.id)}/questions/new`;
 
   return (
     <section className="m-4 min-w-0 overflow-hidden border border-gray-100 bg-white">

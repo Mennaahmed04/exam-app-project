@@ -99,7 +99,7 @@ const Sidebar = ({ onNavigate }: { onNavigate?: () => void }) => {
 
             {/* for Admin only*/}
             {(user?.role === "ADMIN" || user?.role === "SUPER_ADMIN") && (
-              <Link href="/admin/diplomas" onClick={onNavigate} className="flex items-center gap-3 px-4 py-3 hover:bg-gray-50 text-[#4F4F4F] border-t border-gray-100">
+              <Link href="/admin/diploma" onClick={onNavigate} className="flex items-center gap-3 px-4 py-3 hover:bg-gray-50 text-[#4F4F4F] border-t border-gray-100">
                 <Bolt size={18} className="text-gray-400" />
                 <span className="text-sm font-medium">Dashboard</span>
               </Link>

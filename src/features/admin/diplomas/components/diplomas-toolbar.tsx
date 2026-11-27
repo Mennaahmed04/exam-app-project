@@ -20,7 +20,7 @@ const DiplomasToolbar = ({ page, limit, total, totalPages, params }: Props) => {
         const qs = new URLSearchParams();
         Object.entries(params).forEach(([k, v]) => v && qs.set(k, v));
         qs.set("page", String(p));
-        return `/admin/diplomas?${qs.toString()}`;
+        return `/admin/diploma?${qs.toString()}`;
     };
 
     const hasPrev = page > 1;
@@ -87,7 +87,7 @@ const DiplomasToolbar = ({ page, limit, total, totalPages, params }: Props) => {
             </div>
 
             <Link
-                href="/admin/diplomas/new"
+                href="/admin/diploma/new"
                 className={cn(buttonVariants(), "w-full justify-center bg-emerald-500 rounded-none p-4 gap-2.5 hover:bg-emerald-600 text-white sm:w-auto")}
             >
                 <Plus size={16} /> Add New Diploma

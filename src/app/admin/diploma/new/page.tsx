@@ -6,7 +6,7 @@ export default function NewDiplomaPage() {
     <>
       <AdminBreadcrumb
         items={[
-          { label: "Diplomas", href: "/admin/diplomas" },
+          { label: "Diplomas", href: "/admin/diploma" },
           { label: "Add New Diploma" },
         ]}
       />

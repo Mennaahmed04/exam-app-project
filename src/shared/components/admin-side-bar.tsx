@@ -14,12 +14,12 @@ const AdminSidebar = ({ onNavigate }: { onNavigate?: () => void }) => {
     {
       name: "Diplomas",
       icon: <GraduationCapIcon />,
-      path: "/admin/diplomas",
+      path: "/admin/diploma",
     },
     {
       name: "Exams",
       icon: <BookOpenCheck />,
-      path: "/admin/exams",
+      path: "/admin/exam",
     },
     {
       name: "Account Settings",

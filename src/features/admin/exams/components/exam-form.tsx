@@ -34,7 +34,7 @@ type ExamFormProps =
 
 type SelectedImage = { file: File; previewUrl: string };
 
-const LIST_PATH = '/admin/exams';
+const LIST_PATH = '/admin/exam';
 
 // Allowed image formats and max size (5 MB)
 const IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/gif', 'image/webp'];
@@ -58,7 +58,7 @@ const uploadImage = async (file: File): Promise<string> => {
   const uploadData = new FormData();
   uploadData.set('image', file);
 
-  const response = await fetch('/api/admin/exams/upload', {
+  const response = await fetch('/api/admin/exam/upload', {
     method: 'POST',
     body: uploadData,
   });
@@ -105,7 +105,7 @@ export default function ExamForm(props: ExamFormProps) {
   const imageSize = imageFile ? formatFileSize(imageFile.size) : remoteImageSize;
   const downloadHref = imageFile
     ? previewUrl
-    : `/api/admin/exams/download?url=${encodeURIComponent(imageUrl)}`;
+    : `/api/admin/exam/download?url=${encodeURIComponent(imageUrl)}`;
 
   // Free the preview URL when it is replaced or the form closes
   useEffect(() => {
@@ -221,7 +221,7 @@ export default function ExamForm(props: ExamFormProps) {
               Diploma:
               <Link
                 className="flex min-w-0 flex-row items-center gap-1 truncate underline"
-                href={`/admin/diplomas/${encodeURIComponent(exam.diplomaId)}`}
+                href={`/admin/diploma/${encodeURIComponent(exam.diplomaId)}`}
               >
                 {exam.diplomaTitle} <ExternalLink size={17} />
               </Link>

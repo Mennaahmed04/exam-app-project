@@ -10,7 +10,7 @@ export default async function EditDiplomaPage({ params }: Props) {
 
   return (
     <>
-      <AdminBreadcrumb items={[{ label: "Diplomas", href: "/admin/diplomas" }, { label: "Edit Diploma" }]} />
+      <AdminBreadcrumb items={[{ label: "Diplomas", href: "/admin/diploma" }, { label: "Edit Diploma" }]} />
       <DiplomaForm mode="edit" diploma={diploma} />
     </>
   );
