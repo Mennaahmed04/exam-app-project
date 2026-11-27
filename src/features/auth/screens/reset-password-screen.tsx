@@ -1,8 +1,10 @@
-import React from 'react'
+import React, { Suspense } from 'react'
 import ResetPasswordForm from '../components/reset-password-form'
 
 export default function ResetPasswordScreen() {
   return (
-  <ResetPasswordForm/>  
+  <Suspense fallback={null}>
+      <ResetPasswordForm />
+    </Suspense>
 )
 }
